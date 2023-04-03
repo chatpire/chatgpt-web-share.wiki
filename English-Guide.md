@@ -76,6 +76,7 @@ console_log_level: INFO # log level, set to DEBUG to obtain more information
 request_log_counter_time_window: 2592000 # request log time range, default is the last 30 days
 request_log_counter_interval: 1800 # request log statistics granularity, default is 30 minutes
 ask_log_time_window: 2592000 # conversation log time range, default is the last 7 days
+sync_conversations_regularly: yes # whether sync conversations from chatgpt account every 12 hours
 ```
 
 Here are some explanations.
