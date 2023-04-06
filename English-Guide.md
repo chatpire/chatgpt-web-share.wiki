@@ -132,9 +132,7 @@ poetry install
 poetry run python main.py
 ```
 
-After installing Caddy, create the Caddyfile file, the content of which is referenced in [Caddyfile](Caddyfile).
-
-Start Caddy using `caddy start`. If you wish to use Nginx, please refer to the Caddyfile file to configure Nginx.
+After installing Caddy, use the Caddyfile file provided in project, and start Caddy using `caddy start`. If you wish to use Nginx, please refer to the Caddyfile file to configure Nginx.
 
 # Upgrading Version
 
