@@ -1,3 +1,5 @@
+Notice: English guide is now outdated, please temporarily refer to the Chinese version.
+
 # Preparation
 
 Before deployment, you need a server with a stable IP address that can use OpenAI services without frequent changes to avoid the risk of account suspension. Additionally, it is recommended to use a ChatGPT Plus account.
